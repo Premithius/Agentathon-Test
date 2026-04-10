@@ -1,0 +1,5 @@
+Q1: Books: $217,594,157.65; Beauty: $170,307,509.96; Home & Kitchen: $156,171,263.98; Sports: $95,923,697.59; Clothing: $83,242,196.92; Groceries: $22,505,114.59; Electronics: $20,095,618.37
+Q2: South: 12.73 days; East: 12.69 days; North: 5.81 days; West: 5.76 days; Central: 5.44 days
+Q3: Duplicate order IDs: 68; Quantity outliers (>1000): 12; Price format errors: 22; Invalid discounts: 19; Total null cells: 2795
+Q4: UPI: 11.59%; Net Banking: 10.23%; Credit Card: 9.81%; Debit Card: 9.62%; Cash on Delivery: 8.06%
+Q5: Total revenue across 2,690 valid orders reached $897,543,539.42, with Books as the top-performing category at 24.2% of revenue. The overall return rate stands at 10.3%, indicating a need to investigate product quality and fulfilment performance across payment segments. Data integrity requires immediate attention — 2795 null cells and 68 duplicate order IDs were detected in the raw dataset, which must be remediated to ensure accurate downstream reporting.
